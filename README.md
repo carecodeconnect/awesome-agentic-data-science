@@ -100,7 +100,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 ## Worked setups
 
-- [pi_sandbox](https://github.com/carecodeconnect/pi_sandbox) - Local-first agentic data science: OpenSpec plan, skore-skills harness, marimo, MLflow, clean-room container and phone access, with a [review of the silent-failures paper against that workflow](https://github.com/carecodeconnect/pi_sandbox/blob/main/docs/21-silent-failures-agentic-ds.md).
+- [agentic-ds-workbench](https://github.com/carecodeconnect/agentic-ds-workbench) - Local-first agentic data science: OpenSpec plan, skore-skills harness, marimo, MLflow, clean-room container and phone access, with a [review of the silent-failures paper against that workflow](https://github.com/carecodeconnect/agentic-ds-workbench/blob/main/docs/21-silent-failures-agentic-ds.md).
 
 ## Related lists
 
