@@ -16,6 +16,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Courses](#courses)
 - [Talks and podcasts](#talks-and-podcasts)
 - [Tools for R and Python](#tools-for-r-and-python)
+- [Local models](#local-models)
 - [Worked setups](#worked-setups)
 - [Related lists](#related-lists)
 
@@ -165,6 +166,13 @@ How the pieces fit: who plans, who writes the code, and where the checks sit.
 - [querychat](https://github.com/posit-dev/querychat) - Chat with a data frame through generated SQL, in R and Python.
 - [gander](https://github.com/simonpcouch/gander) - LLM assistance in the R editor that sees your data.
 - [Positron](https://github.com/posit-dev/positron) - Data science IDE for Python and R, with an assistant and the Databot agent.
+
+## Local models
+
+- [Satyrn](https://satyrn.ai/) - Local-first, open community project for Python developers working with AI, with its own models, evals and engine.
+- [Satyrn Models](https://huggingface.co/satyrn-ai) - Open-weight fine-tunes (Mellum2.1, Qwen3.8, Ornith) trained for agentic Python 3.15 work, with GGUF builds for local use; [training pipeline](https://github.com/satyrn-ai/satyrn-models).
+- [Satyrn Evals](https://github.com/satyrn-ai/satyrn-evals) - Evidence-driven evaluation harnesses for agent work with local models.
+- [Satyrn Pi](https://github.com/satyrn-ai/satyrn-pi) - A small local model as a bounded coding worker inside the pi agent; early, package skeletons only.
 
 ## Worked setups
 
