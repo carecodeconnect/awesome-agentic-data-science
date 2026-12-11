@@ -12,6 +12,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Benchmarks](#benchmarks)
 - [Harnesses and skills](#harnesses-and-skills)
 - [Books](#books)
+- [Talks and podcasts](#talks-and-podcasts)
 - [Tools for R and Python](#tools-for-r-and-python)
 - [Worked setups](#worked-setups)
 - [Related lists](#related-lists)
@@ -99,6 +100,12 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 - [Learn AI Data Engineering](https://www.manning.com/books/learn-ai-data-engineering) - Manning, AI inside data pipelines, including agentic workflows for cleaning and transforming data.
 - [Generative AI with LangChain, Second Edition](https://www.packtpub.com/en-us/product/generative-ai-with-langchain-9781837022014) - Auffarth and Kuligin (Packt), with a chapter on agents for data analysis and data science.
+
+## Talks and podcasts
+
+- [The Future of Agentic Data Science](https://luma.com/juquutuy) - Vanishing Gradients livestream with Hugo Bowne-Anderson and Thomas Wiecki on doing data science with agents (recording on YouTube).
+- [Data Science Meets Agentic AI: From Notebooks to Production](https://luma.com/bzm5etak) - Vanishing Gradients livestream with Michael Kennedy on engineering discipline for agent-driven data science.
+- [Talk Python To Me #526: Building Data Science with Foundation LLM Models](https://talkpython.fm/526) - Hugo Bowne-Anderson on data science workflows built on LLMs and agents.
 
 ## Tools for R and Python
 
