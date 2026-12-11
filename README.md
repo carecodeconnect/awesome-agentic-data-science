@@ -12,6 +12,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Benchmarks](#benchmarks)
 - [Harnesses and skills](#harnesses-and-skills)
 - [Books](#books)
+- [Courses](#courses)
 - [Talks and podcasts](#talks-and-podcasts)
 - [Tools for R and Python](#tools-for-r-and-python)
 - [Worked setups](#worked-setups)
@@ -100,6 +101,13 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 - [Learn AI Data Engineering](https://www.manning.com/books/learn-ai-data-engineering) - Manning, AI inside data pipelines, including agentic workflows for cleaning and transforming data.
 - [Generative AI with LangChain, Second Edition](https://www.packtpub.com/en-us/product/generative-ai-with-langchain-9781837022014) - Auffarth and Kuligin (Packt), with a chapter on agents for data analysis and data science.
+
+## Courses
+
+- [Agentic AI for Data Science](https://www.pymc-labs.com/courses/agentic-ai-data-science) - PyMC Labs live workshop on agent workflows that keep statistical rigour, reproducibility and trust.
+- [Tabular Foundation Models for Data Science Agents](https://www.deeplearning.ai/courses/tabular-foundation-models-for-data-science-agents) - DeepLearning.AI short course with Prior Labs, introduced by Andrew Ng, on giving agents TabPFN for predictions on tables.
+- [Building and Evaluating Data Agents](https://www.deeplearning.ai/courses/building-and-evaluating-data-agents) - DeepLearning.AI and Snowflake on a multi-agent system that plans, queries data sources and is evaluated.
+- [Agentic AI](https://www.deeplearning.ai/courses/agentic-ai) - Andrew Ng's course on reflection, tool use, planning and multi-agent patterns, with a research agent as the project.
 
 ## Talks and podcasts
 
