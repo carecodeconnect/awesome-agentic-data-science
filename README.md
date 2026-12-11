@@ -35,6 +35,8 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Coding agents in the social sciences](https://www.anthropic.com/research/coding-agents-social-sciences) - Anthropic research on how coding agents are used for social-science data analysis.
 - [The Unreasonable Effectiveness of Quarto](https://www.jhelvy.com/blog/2026-05-12-quarto-optimal-claude-output/) - John Paul Helveston on Quarto as the output format for agent-written analyses.
 - [Documenting your software libraries for agents](https://jacobtomlinson.dev/posts/2026/documenting-your-software-libraries-for-agents/) - Jacob Tomlinson on writing data library docs that agents can use.
+- [We're teaching agents the skills of data science](https://www.probabl.ai/blog/teaching-agents-data-science-skills/) - Probabl on methodology and statistical thinking as skills, and what a statistical harness must do.
+- [Agentic data scientists: redefining the future of analytics](https://developer.ibm.com/articles/agentic-data-scientists) - IBM on data science as a hybrid of human expertise and agents.
 
 ## Silent failures and evaluation
 
@@ -51,6 +53,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Many AI Analysts, One Dataset](https://arxiv.org/abs/2602.18710) - Bertran et al. (PNAS), how far conclusions vary when many agents analyse the same data.
 - [Fail Loudly: An Auditable Runtime for Agentic Data Analysis](https://arxiv.org/abs/2609.32528) - Yan et al., a runtime that makes agent analyses auditable.
 - [Ambig-DS](https://arxiv.org/abs/2605.09698) - Stoisser et al., whether agents notice that a task is ambiguously framed.
+- [Measuring reliability in AI-assisted Bayesian modeling](https://www.pymc-labs.com/blog-posts/improving-ai-agent-performance-with-domain-skills) - PyMC Labs benchmark: a modelling skill raised working Bayesian models from 60% to 93% of agent runs.
 
 ## Data science agents
 
@@ -65,6 +68,8 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [CEDAR](https://arxiv.org/abs/2601.06606) - Roy et al., context engineering for agentic data science.
 - [DS-Lighting](https://arxiv.org/abs/2608.28590) - Liu, making the agent harness explicit in data science automation.
 - [autoresearch](https://github.com/karpathy/autoresearch) - Andrej Karpathy's agents that run ML research autonomously, editing and training nanochat on a single GPU.
+- [CoMind](https://github.com/comind-ml/CoMind) - Community-augmented ML engineering agent that draws on Kaggle discussions.
+- [AutoKaggle](https://github.com/multimodal-art-projection/AutoKaggle) - Multi-agent framework for end-to-end Kaggle-style data science competitions.
 
 ## Benchmarks
 
@@ -86,6 +91,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 - [skore-skills](https://github.com/probabl-ai/skore-skills) - Agent skills that take a model from framing through exploration, pipeline, smoke test, evaluation and audit.
 - [marimo-pair](https://github.com/marimo-team/marimo-pair) - Lets an agent inspect and edit a live marimo notebook.
+- [kedro-skills](https://github.com/kedro-org/kedro-skills) - Skills that give coding agents Kedro's pipeline conventions, for projects mixing deterministic and agentic steps.
 
 ## Books
 
