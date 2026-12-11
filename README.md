@@ -103,8 +103,17 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 ## Talks and podcasts
 
-- [The Future of Agentic Data Science](https://luma.com/juquutuy) - Vanishing Gradients livestream with Hugo Bowne-Anderson and Thomas Wiecki on doing data science with agents (recording on YouTube).
-- [Data Science Meets Agentic AI: From Notebooks to Production](https://luma.com/bzm5etak) - Vanishing Gradients livestream with Michael Kennedy on engineering discipline for agent-driven data science.
+- [The State of Agentic Data Science: From Hype to Real-World Impact](https://www.youtube.com/watch?v=OX0UhEVdc_4) - PyMC Labs panel on the survey results, evaluation as the bottleneck, and agents checking agents.
+- [Agentic Data Science: How to engineer trust into Analytics and Modeling agents](https://www.youtube.com/watch?v=ess4qV8JKQc) - PyMC Labs webinar on verification stacks and a skill registry, with a marketing mix case study.
+- [The Future of Agentic Data Science](https://www.youtube.com/watch?v=fm5fd-OlYkM) - Vanishing Gradients livestream with Hugo Bowne-Anderson and Thomas Wiecki.
+- [Data Science Meets Agentic AI: From Notebooks to Production](https://www.youtube.com/watch?v=jfSRxxO3aRo) - Vanishing Gradients livestream with Michael Kennedy on engineering discipline for agent-driven data science.
+- [Agentic Data Science with Eric Ma](https://www.youtube.com/watch?v=hgIMw-P9ylI) - ODSC AI X podcast: delegating analysis, verifying it, harnesses, and marimo notebooks.
+- [Agentic Data Science in a Reproducible Marimo Notebook](https://www.youtube.com/watch?v=Ietl5dUXa7c) - Agents and Engineers podcast with Eric Ma on agents as collaborators in exploratory work.
+- [Productive Patterns for Agent-Assisted Programming](https://www.youtube.com/watch?v=XXR2_pYGNgs) - Eric Ma at PyData Boston 2025.
+- [How to Do Agentic Data Analysis](https://www.youtube.com/watch?v=GHyw7inPMS4) - DataCamp live session on an agent-assisted analysis workflow in Jupyter.
+- [Agent-Based Hyperparameter Optimization for Gradient Boosted Trees](https://www.youtube.com/watch?v=O6Zp5J56FCI) - PyCon DE and PyData talk on agents tuning tabular models.
+- [Engineering a reliable analytics agent from scratch](https://www.youtube.com/watch?v=XvsrRUqyTpg) - PyData talk, "SQL is Dead, Long Live SQL", on building and testing an analytics agent.
+- [DataFramed: Can AI Agents Outperform a Data Scientist?](https://www.datacamp.com/podcast/can-ai-agents-outperform-a-data-scientist) - James Zou of Stanford on how far data science agents get.
 - [Talk Python To Me #526: Building Data Science with Foundation LLM Models](https://talkpython.fm/526) - Hugo Bowne-Anderson on data science workflows built on LLMs and agents.
 
 ## Tools for R and Python
