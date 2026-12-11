@@ -11,15 +11,8 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Data science agents](#data-science-agents)
 - [Benchmarks](#benchmarks)
 - [Harnesses and skills](#harnesses-and-skills)
-- [Coding agents](#coding-agents)
 - [Books](#books)
-- [Python tools](#python-tools)
-- [R tools](#r-tools)
-- [Planning and specification](#planning-and-specification)
-- [Tabular models and AutoML baselines](#tabular-models-and-automl-baselines)
-- [Local models](#local-models)
-- [Remote and phone access](#remote-and-phone-access)
-- [Plots and tables](#plots-and-tables)
+- [Tools for R and Python](#tools-for-r-and-python)
 - [Worked setups](#worked-setups)
 - [Related lists](#related-lists)
 
@@ -89,69 +82,21 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 - [skore-skills](https://github.com/probabl-ai/skore-skills) - Agent skills that take a model from framing through exploration, pipeline, smoke test, evaluation and audit.
 - [marimo-pair](https://github.com/marimo-team/marimo-pair) - Lets an agent inspect and edit a live marimo notebook.
-- [Superpowers](https://github.com/obra/superpowers) - Skills library for planning, test-driven work and review with coding agents.
-- [anthropics/skills](https://github.com/anthropics/skills) - Anthropic's official agent skills.
-
-## Coding agents
-
-- [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's agentic coding tool for the terminal.
-- [OpenCode](https://github.com/anomalyco/opencode) - Open-source terminal coding agent that works with many model providers.
-- [pi](https://github.com/earendil-works/pi) - Minimal, extensible coding agent that runs well on local models.
 
 ## Books
 
-- [AI Agents in Action, Second Edition](https://www.manning.com/books/ai-agents-in-action-second-edition) - Lanham (Manning), designing, evaluating and deploying agents.
-- [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch) - Hur and Song (Manning), an agent with search, local file exploration and retrieval.
 - [Learn AI Data Engineering](https://www.manning.com/books/learn-ai-data-engineering) - Manning, AI inside data pipelines, including agentic workflows for cleaning and transforming data.
-- [AI Agents: The Definitive Guide](https://books.google.com/books/about/AI_Agents_The_Definitive_Guide.html?id=4-IFEgAAQBAJ) - Koenigstein (O'Reilly), design, deployment and evaluation of agents.
 - [Generative AI with LangChain, Second Edition](https://www.packtpub.com/en-us/product/generative-ai-with-langchain-9781837022014) - Auffarth and Kuligin (Packt), with a chapter on agents for data analysis and data science.
 
-## Python tools
+## Tools for R and Python
 
-- [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebooks stored as plain scripts.
 - [MLflow](https://github.com/mlflow/mlflow) - Experiment tracking, model registry and agent traces.
-- [skrub](https://github.com/skrub-data/skrub) - Machine learning on messy dataframes, with table reports.
-- [scikit-learn](https://github.com/scikit-learn/scikit-learn) - Pipelines and cross-validation that keep preprocessing inside the folds.
-- [Dagster](https://github.com/dagster-io/dagster) - Orchestration for work with several dependent steps.
-- [AgentsView](https://github.com/kenn-io/agentsview) - Browse and search coding-agent sessions.
-
-## R tools
-
 - [ellmer](https://github.com/tidyverse/ellmer) - Call LLM APIs from R, with tool calling and structured extraction.
 - [btw](https://github.com/posit-dev/btw) - Describes your R session, data and package docs to an LLM; tools for agents working in R.
 - [mcptools](https://github.com/posit-dev/mcptools) - Model Context Protocol for R: let agents run R, or give R sessions MCP tools.
-- [vitals](https://github.com/tidyverse/vitals) - Evaluate LLM applications from R.
-- [ragnar](https://github.com/tidyverse/ragnar) - Retrieval-augmented generation in R.
 - [querychat](https://github.com/posit-dev/querychat) - Chat with a data frame through generated SQL, in R and Python.
 - [gander](https://github.com/simonpcouch/gander) - LLM assistance in the R editor that sees your data.
-- [tidymodels](https://github.com/tidymodels/tidymodels) - Modelling with resampling that keeps preprocessing inside the folds.
-- [probably](https://github.com/tidymodels/probably) - Calibration and threshold post-processing for tidymodels.
-- [mlr3](https://github.com/mlr-org/mlr3) - Machine learning in R with pipelines and resampling.
 - [Positron](https://github.com/posit-dev/positron) - Data science IDE for Python and R, with an assistant and the Databot agent.
-
-## Planning and specification
-
-- [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Spec-driven development: agree a proposal, specs and tasks before the agent writes code.
-
-## Tabular models and AutoML baselines
-
-- [AutoGluon](https://github.com/autogluon/autogluon) - AutoML for tabular data; a strong baseline that is not an agent.
-- [TabPFN](https://github.com/PriorLabs/TabPFN) - Tabular foundation model for small data.
-- [TabICL](https://github.com/soda-inria/tabicl) - Tabular foundation model for in-context learning on larger data.
-
-## Local models
-
-- [Ollama](https://github.com/ollama/ollama) - Run open models locally.
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) - LLM inference in C/C++, the engine behind many local setups.
-
-## Remote and phone access
-
-- [T3 Code](https://github.com/pingdotgg/t3code) - Web and mobile front end for coding agents running on your own machine.
-
-## Plots and tables
-
-- [plotnine](https://github.com/has2k1/plotnine) - Grammar of graphics for Python.
-- [Great Tables](https://github.com/posit-dev/great-tables) - Publication-quality tables from dataframes.
 
 ## Worked setups
 
