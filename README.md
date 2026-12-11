@@ -12,7 +12,8 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Benchmarks](#benchmarks)
 - [Harnesses and skills](#harnesses-and-skills)
 - [Coding agents](#coding-agents)
-- [Notebooks, tracking and pipelines](#notebooks-tracking-and-pipelines)
+- [Python tools](#python-tools)
+- [R tools](#r-tools)
 - [Planning and specification](#planning-and-specification)
 - [Tabular models and AutoML baselines](#tabular-models-and-automl-baselines)
 - [Local models](#local-models)
@@ -31,6 +32,8 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Automating Data Science: Prospects and Challenges](https://arxiv.org/abs/2105.05699) - De Bie et al., the framing of which parts of data science can be automated.
 - [Large Language Model-based Data Science Agent: A Survey](https://arxiv.org/abs/2508.02744) - Survey by agent design and by data science stage.
 - [LLM-Based Data Science Agents: A Survey of Capabilities, Challenges, and Future Directions](https://arxiv.org/abs/2510.04023) - Maps 45 systems onto the six stages of the data science lifecycle.
+- [What is an agent?](https://tidydesign.substack.com/p/what-is-an-agent) - Hadley Wickham on agents as a model inside a harness that runs local tools, with ellmer, Claude Code and Codex as examples.
+- [Your LLM can't math (and that's ok)](https://substack.hadley.nz/p/your-llm-cant-math-and-thats-ok) - Hadley Wickham on giving the model tools for computation instead of trusting its arithmetic.
 - [Measuring Data Science Automation](https://arxiv.org/abs/2506.08800) - Review of how data science assistants and agents are evaluated, and what no evaluation covers.
 
 ## Silent failures and evaluation
@@ -74,7 +77,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [OpenCode](https://github.com/anomalyco/opencode) - Open-source terminal coding agent that works with many model providers.
 - [pi](https://github.com/earendil-works/pi) - Minimal, extensible coding agent that runs well on local models.
 
-## Notebooks, tracking and pipelines
+## Python tools
 
 - [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebooks stored as plain scripts.
 - [MLflow](https://github.com/mlflow/mlflow) - Experiment tracking, model registry and agent traces.
@@ -82,7 +85,20 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [scikit-learn](https://github.com/scikit-learn/scikit-learn) - Pipelines and cross-validation that keep preprocessing inside the folds.
 - [Dagster](https://github.com/dagster-io/dagster) - Orchestration for work with several dependent steps.
 - [AgentsView](https://github.com/kenn-io/agentsview) - Browse and search coding-agent sessions.
-- [Positron](https://github.com/posit-dev/positron) - Data science IDE for Python and R.
+
+## R tools
+
+- [ellmer](https://github.com/tidyverse/ellmer) - Call LLM APIs from R, with tool calling and structured extraction.
+- [btw](https://github.com/posit-dev/btw) - Describes your R session, data and package docs to an LLM; tools for agents working in R.
+- [mcptools](https://github.com/posit-dev/mcptools) - Model Context Protocol for R: let agents run R, or give R sessions MCP tools.
+- [vitals](https://github.com/tidyverse/vitals) - Evaluate LLM applications from R.
+- [ragnar](https://github.com/tidyverse/ragnar) - Retrieval-augmented generation in R.
+- [querychat](https://github.com/posit-dev/querychat) - Chat with a data frame through generated SQL, in R and Python.
+- [gander](https://github.com/simonpcouch/gander) - LLM assistance in the R editor that sees your data.
+- [tidymodels](https://github.com/tidymodels/tidymodels) - Modelling with resampling that keeps preprocessing inside the folds.
+- [probably](https://github.com/tidymodels/probably) - Calibration and threshold post-processing for tidymodels.
+- [mlr3](https://github.com/mlr-org/mlr3) - Machine learning in R with pipelines and resampling.
+- [Positron](https://github.com/posit-dev/positron) - Data science IDE for Python and R, with an assistant and the Databot agent.
 
 ## Planning and specification
 
@@ -122,7 +138,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 ## Contributing
 
-Contributions welcome. Read the [contribution guidelines](contributing.md) first.
+Contributions welcome. Read the [contribution guidelines](contributing.md) first. This project follows a [code of conduct](code-of-conduct.md).
 
 ## License
 
