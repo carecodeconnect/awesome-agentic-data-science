@@ -44,6 +44,8 @@ How the pieces fit: who plans, who writes the code, and where the checks sit.
 
 *An agent working in a real desktop, checked by an evaluator. Figure 4 of Rahman et al., [DSAgentBench](https://arxiv.org/abs/2608.10366), EMNLP 2026, CC BY 4.0, cropped.*
 
+- [R³DAO framework (Figure 1)](https://openreview.net/forum?id=KxOlRNsRDG) - A closed loop of hierarchical exploration, execution and local recovery for long data agent runs. *Liu et al., ICML 2026.*
+- [Data analysis agent failure taxonomy (Figure 1)](https://openreview.net/forum?id=qkGykXowMU) - Failures mapped across planning, data, method, execution, insight and communication, with a critic in the loop. *Liu et al., COLM 2026.*
 - [Agentic data science workflow (Figure 10)](https://hello.probabl.ai/state-of-tabular-ai-report-2026) - The State of Tabular AI Report 2026's diagram of a data scientist steering an agent through a statistical harness, chapter 5.
 - [The agentic data science playbook](https://www.oreilly.com/radar/the-agentic-data-science-playbook/) - Specification and verification as the human's two jobs, with context and harness files the agent reads.
 - [How to Do Agentic Data Science](https://ericmjl.github.io/blog/2026/2/1/how-to-do-agentic-data-science) - A practitioner's loop: observable goals, project structure, fast iteration.
@@ -89,7 +91,7 @@ How the pieces fit: who plans, who writes the code, and where the checks sit.
 - [Ambig-DS](https://arxiv.org/abs/2605.09698) - Whether agents notice that a task is ambiguously framed. *Stoisser et al., arXiv 2026.*
 - [Measuring reliability in AI-assisted Bayesian modeling](https://www.pymc-labs.com/blog-posts/improving-ai-agent-performance-with-domain-skills) - PyMC Labs benchmark: a modelling skill raised working Bayesian models from 60% to 93% of agent runs.
 - [AgentDS Technical Report: Benchmarking the Future of Human-AI Collaboration in Domain-Specific Data Science](https://arxiv.org/abs/2603.19005) - In domain-specific data science, human-led and AI-assisted work beats autonomous agents. *Luo et al., arXiv 2026.*
-- [A Diagnostic Failure Taxonomy and Trajectory Critic for Data Agent Improvement](https://openreview.net/forum?id=qkGykXowMU) - Where data analysis agents fail, stage by stage, and a runtime critic that catches cascading failures. *COLM 2026.*
+- [A Diagnostic Failure Taxonomy and Trajectory Critic for Data Agent Improvement](https://openreview.net/forum?id=qkGykXowMU) - Where data analysis agents fail, stage by stage, and a runtime critic that catches cascading failures. *Liu et al., COLM 2026.*
 
 ## Data science agents
 
@@ -106,7 +108,7 @@ How the pieces fit: who plans, who writes the code, and where the checks sit.
 - [autoresearch](https://github.com/karpathy/autoresearch) - Andrej Karpathy's agents that run ML research autonomously, editing and training nanochat on a single GPU.
 - [CoMind](https://github.com/comind-ml/CoMind) - Community-augmented ML engineering agent that draws on Kaggle discussions.
 - [AutoKaggle](https://github.com/multimodal-art-projection/AutoKaggle) - Multi-agent framework for end-to-end Kaggle-style data science competitions.
-- [R³DAO: Reactive Recovery and Reconstruction for Long-horizon Data Agent Orchestration](https://openreview.net/forum?id=KxOlRNsRDG) - Hierarchical planning and local recovery to keep long data science runs on track. *ICML 2026.*
+- [R³DAO: Reactive Recovery and Reconstruction for Long-horizon Data Agent Orchestration](https://openreview.net/forum?id=KxOlRNsRDG) - Hierarchical planning and local recovery to keep long data science runs on track. *Liu et al., ICML 2026.*
 
 ## Benchmarks
 
