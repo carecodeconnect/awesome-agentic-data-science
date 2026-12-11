@@ -12,6 +12,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Benchmarks](#benchmarks)
 - [Harnesses and skills](#harnesses-and-skills)
 - [Coding agents](#coding-agents)
+- [Books](#books)
 - [Python tools](#python-tools)
 - [R tools](#r-tools)
 - [Planning and specification](#planning-and-specification)
@@ -35,6 +36,9 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [What is an agent?](https://tidydesign.substack.com/p/what-is-an-agent) - Hadley Wickham on agents as a model inside a harness that runs local tools, with ellmer, Claude Code and Codex as examples.
 - [Your LLM can't math (and that's ok)](https://substack.hadley.nz/p/your-llm-cant-math-and-thats-ok) - Hadley Wickham on giving the model tools for computation instead of trusting its arithmetic.
 - [Measuring Data Science Automation](https://arxiv.org/abs/2506.08800) - Review of how data science assistants and agents are evaluated, and what no evaluation covers.
+- [A Survey on Large Language Model-based Agents for Statistics and Data Science](https://arxiv.org/abs/2412.14222) - Sun et al., agents for statistical analysis and data science work.
+- [A Survey of Data Agents: Emerging Paradigm or Overstated Hype?](https://arxiv.org/abs/2510.23587) - Zhu et al., levels of autonomy for data agents.
+- [Data Agents: Agentic Data Systems](https://arxiv.org/abs/2609.24137) - Li et al., data systems built around agents.
 
 ## Silent failures and evaluation
 
@@ -47,6 +51,10 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Judging LLM-as-a-Judge](https://arxiv.org/abs/2306.05685) - Zheng et al., the basis for using a model to review a pipeline.
 - [Measuring Agents in Production](https://arxiv.org/abs/2512.04123) - Pan et al. on how agents are deployed and evaluated in practice.
 - [skore](https://github.com/probabl-ai/skore) - Evaluation reports for scikit-learn estimators, with built-in methodological checks.
+- [Sanity Checks for Agentic Data Science](https://arxiv.org/abs/2604.11003) - Rewolinski et al., checks that show whether an agent's conclusion holds up.
+- [Many AI Analysts, One Dataset](https://arxiv.org/abs/2602.18710) - Bertran et al. (PNAS), how far conclusions vary when many agents analyse the same data.
+- [Fail Loudly: An Auditable Runtime for Agentic Data Analysis](https://arxiv.org/abs/2609.32528) - Yan et al., a runtime that makes agent analyses auditable.
+- [Ambig-DS](https://arxiv.org/abs/2605.09698) - Stoisser et al., whether agents notice that a task is ambiguously framed.
 
 ## Data science agents
 
@@ -56,6 +64,10 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - Agentic LLM trained for autonomous data science.
 - [AI Data Science Team](https://github.com/business-science/ai-data-science-team) - A team of specialised agents for common data science tasks.
 - [ReAct](https://arxiv.org/abs/2210.03629) - Yao et al., the reason-and-act loop most simple agents follow.
+- [Data Interpreter](https://arxiv.org/abs/2402.18679) - Hong et al., hierarchical graph planning for data science tasks.
+- [DS-STAR](https://arxiv.org/abs/2509.21825) - Nam et al., data science agent for heterogeneous files and open-ended questions.
+- [CEDAR](https://arxiv.org/abs/2601.06606) - Roy et al., context engineering for agentic data science.
+- [DS-Lighting](https://arxiv.org/abs/2608.28590) - Liu, making the agent harness explicit in data science automation.
 
 ## Benchmarks
 
@@ -63,6 +75,15 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [DSBench](https://github.com/LiqiangJing/DSBench) - Data analysis and modelling tasks from real competitions.
 - [MLAgentBench](https://github.com/snap-stanford/MLAgentBench) - ML experimentation tasks for language agents.
 - [TabArena](https://github.com/autogluon/tabarena) - Living benchmark for tabular machine learning; the reference to beat.
+- [DSGym](https://arxiv.org/abs/2601.16344) - Nie et al., a framework to evaluate and train data science agents.
+- [DSAEval](https://arxiv.org/abs/2601.13591) - Sun et al., real-world data science problems across domains.
+- [DSAgentBench](https://arxiv.org/abs/2608.10366) - Rahman et al., end-to-end workflows in real computer environments.
+- [DataSciBench](https://arxiv.org/abs/2502.13897) - Zhang et al., LLM agent benchmark for data science.
+- [DA-Code](https://arxiv.org/abs/2410.07331) - Huang et al., agentic data science code generation.
+- [Benchmarking Data Science Agents](https://arxiv.org/abs/2402.17168) - Zhang et al., DSEval, an early evaluation paradigm for data science agents.
+- [TML-Bench](https://arxiv.org/abs/2603.05764) - Pinchuk, tabular ML tasks for data science agents.
+- [CausalDS](https://arxiv.org/abs/2607.08093) - Leban et al., causal reasoning in data science agents.
+- [DSArena](https://arxiv.org/abs/2611.36888) - Sun et al., data science agents compared by human preference.
 
 ## Harnesses and skills
 
@@ -76,6 +97,14 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's agentic coding tool for the terminal.
 - [OpenCode](https://github.com/anomalyco/opencode) - Open-source terminal coding agent that works with many model providers.
 - [pi](https://github.com/earendil-works/pi) - Minimal, extensible coding agent that runs well on local models.
+
+## Books
+
+- [AI Agents in Action, Second Edition](https://www.manning.com/books/ai-agents-in-action-second-edition) - Lanham (Manning), designing, evaluating and deploying agents.
+- [Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch) - Hur and Song (Manning), an agent with search, local file exploration and retrieval.
+- [Learn AI Data Engineering](https://www.manning.com/books/learn-ai-data-engineering) - Manning, AI inside data pipelines, including agentic workflows for cleaning and transforming data.
+- [AI Agents: The Definitive Guide](https://books.google.com/books/about/AI_Agents_The_Definitive_Guide.html?id=4-IFEgAAQBAJ) - Koenigstein (O'Reilly), design, deployment and evaluation of agents.
+- [Generative AI with LangChain, Second Edition](https://www.packtpub.com/en-us/product/generative-ai-with-langchain-9781837022014) - Auffarth and Kuligin (Packt), with a chapter on agents for data analysis and data science.
 
 ## Python tools
 
