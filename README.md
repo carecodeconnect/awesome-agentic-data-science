@@ -32,6 +32,9 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [A Survey on Large Language Model-based Agents for Statistics and Data Science](https://arxiv.org/abs/2412.14222) - Sun et al., agents for statistical analysis and data science work.
 - [A Survey of Data Agents: Emerging Paradigm or Overstated Hype?](https://arxiv.org/abs/2510.23587) - Zhu et al., levels of autonomy for data agents.
 - [Data Agents: Agentic Data Systems](https://arxiv.org/abs/2609.24137) - Li et al., data systems built around agents.
+- [Coding agents in the social sciences](https://www.anthropic.com/research/coding-agents-social-sciences) - Anthropic research on how coding agents are used for social-science data analysis.
+- [The Unreasonable Effectiveness of Quarto](https://www.jhelvy.com/blog/2026-05-12-quarto-optimal-claude-output/) - John Paul Helveston on Quarto as the output format for agent-written analyses.
+- [Documenting your software libraries for agents](https://jacobtomlinson.dev/posts/2026/documenting-your-software-libraries-for-agents/) - Jacob Tomlinson on writing data library docs that agents can use.
 
 ## Silent failures and evaluation
 
@@ -61,6 +64,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [DS-STAR](https://arxiv.org/abs/2509.21825) - Nam et al., data science agent for heterogeneous files and open-ended questions.
 - [CEDAR](https://arxiv.org/abs/2601.06606) - Roy et al., context engineering for agentic data science.
 - [DS-Lighting](https://arxiv.org/abs/2608.28590) - Liu, making the agent harness explicit in data science automation.
+- [autoresearch](https://github.com/karpathy/autoresearch) - Andrej Karpathy's agents that run ML research autonomously, editing and training nanochat on a single GPU.
 
 ## Benchmarks
 
