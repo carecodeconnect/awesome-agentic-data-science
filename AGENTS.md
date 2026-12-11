@@ -21,3 +21,5 @@ This repository is a curated awesome list: one `README.md`, plus `contributing.m
 - No personal data: no e-mail addresses, IP addresses, host or tailnet names, local paths
   or tokens anywhere in the repository.
 - One topic per commit, written as a plain sentence.
+
+- Papers end with a citation `*Surname et al., Venue Year.*`; see contributing.md.
