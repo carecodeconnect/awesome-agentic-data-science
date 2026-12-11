@@ -37,6 +37,8 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Documenting your software libraries for agents](https://jacobtomlinson.dev/posts/2026/documenting-your-software-libraries-for-agents/) - Jacob Tomlinson on writing data library docs that agents can use.
 - [We're teaching agents the skills of data science](https://www.probabl.ai/blog/teaching-agents-data-science-skills/) - Probabl on methodology and statistical thinking as skills, and what a statistical harness must do.
 - [Agentic data scientists: redefining the future of analytics](https://developer.ibm.com/articles/agentic-data-scientists) - IBM on data science as a hybrid of human expertise and agents.
+- [How to Do Agentic Data Science](https://ericmjl.github.io/blog/2026/2/1/how-to-do-agentic-data-science) - Eric J. Ma's ten lessons from doing data science with coding agents.
+- [The Agentic Data Science Research Lab](https://hugobowne.substack.com/p/the-agentic-data-science-research) - Hugo Bowne-Anderson on a research lab setup run with agents.
 
 ## Silent failures and evaluation
 
