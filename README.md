@@ -40,7 +40,7 @@ How the pieces fit: who plans, who writes the code, and where the checks sit.
 
 *Plan, code, verify, route. Figure 1 of Nam et al., [DS-STAR](https://arxiv.org/abs/2509.21825), CC BY 4.0, cropped.*
 
-![DSAgentBench: a task is set up in a virtual desktop, a vision-language agent acts on screenshots and the accessibility tree, and an evaluator checks existence, format and accuracy of the result.](media/rahman-2026-dsagentbench-workflow.png)
+![DSAgentBench: a task is set up in a virtual desktop, a vision-language agent acts on screenshots and the accessibility tree, and an evaluator checks existence, format and accuracy of the result.](media/rahman-2026-dsagentbench-execution-workflow.png)
 
 *An agent working in a real desktop, checked by an evaluator. Figure 4 of Rahman et al., [DSAgentBench](https://arxiv.org/abs/2608.10366), EMNLP 2026, CC BY 4.0, cropped.*
 
