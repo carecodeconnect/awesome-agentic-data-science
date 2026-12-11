@@ -131,6 +131,10 @@ How the pieces fit: who plans, who writes the code, and where the checks sit.
 - [skore-skills](https://github.com/probabl-ai/skore-skills) - Agent skills that take a model from framing through exploration, pipeline, smoke test, evaluation and audit.
 - [marimo-pair](https://github.com/marimo-team/marimo-pair) - Lets an agent inspect and edit a live marimo notebook.
 - [kedro-skills](https://github.com/kedro-org/kedro-skills) - Skills that give coding agents Kedro's pipeline conventions, for projects mixing deterministic and agentic steps.
+- [pymc-agent-skills](https://github.com/pymc-devs/pymc-agent-skills) - PyMC skills for Bayesian modelling, prior elicitation and ArviZ diagnostics.
+- [data-scientist skill](https://github.com/magnus919/agent-skills/tree/main/data-scientist) - Statistical methodology for agents: test choice, experimental design, causal inference, regression, Bayesian workflow.
+- [data-analytics-skills](https://github.com/nimrodfisher/data-analytics-skills) - Analytics skills for Claude and Codex, including data quality audits, an assumptions log and A/B test analysis.
+- [build-statistical-harness](https://github.com/carecodeconnect/agentic-ds-workbench/blob/main/.agents/skills/build-statistical-harness/SKILL.md) - Builds a harness for one kind of data science work from existing skills plus a cited review of R, Python and statistics literature.
 
 ## Books
 
