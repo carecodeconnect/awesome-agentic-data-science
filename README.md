@@ -6,6 +6,7 @@ Agents can now explore data, build pipelines and report scores on their own. The
 
 ## Contents
 
+- [Workflows](#workflows)
 - [Reports and surveys](#reports-and-surveys)
 - [Silent failures and evaluation](#silent-failures-and-evaluation)
 - [Data science agents](#data-science-agents)
@@ -17,6 +18,22 @@ Agents can now explore data, build pipelines and report scores on their own. The
 - [Tools for R and Python](#tools-for-r-and-python)
 - [Worked setups](#worked-setups)
 - [Related lists](#related-lists)
+
+## Workflows
+
+How the pieces fit: who plans, who writes the code, and where the checks sit.
+
+![Two-agent data science workflow: an author agent retrieves data and writes code, a reviewer agent checks it and validates plots, sharing a memory and a tool hub.](media/rahman-2025-two-agent-workflow.png)
+
+*A two-agent loop, author and reviewer. Figure 3 of Rahman et al., [LLM-Based Data Science Agents: A Survey of Capabilities, Challenges, and Future Directions](https://arxiv.org/abs/2510.04023), CC BY 4.0, cropped.*
+
+![The agentic-ds-workbench loop: plan with OpenSpec, then explore, frame, design, build, smoke test, evaluate and audit with the skore skills, track in MLflow, check, and rerun in a no-network container.](media/agentic-ds-workbench-loop.svg)
+
+*A plan-first loop with a statistical harness and independent review, from [agentic-ds-workbench](https://github.com/carecodeconnect/agentic-ds-workbench), MIT.*
+
+- [Agentic data science workflow (Figure 10)](https://hello.probabl.ai/state-of-tabular-ai-report-2026) - The State of Tabular AI Report 2026's diagram of a data scientist steering an agent through a statistical harness, chapter 5.
+- [The agentic data science playbook](https://www.oreilly.com/radar/the-agentic-data-science-playbook/) - Specification and verification as the human's two jobs, with context and harness files the agent reads.
+- [How to Do Agentic Data Science](https://ericmjl.github.io/blog/2026/2/1/how-to-do-agentic-data-science) - A practitioner's loop: observable goals, project structure, fast iteration.
 
 ## Reports and surveys
 
@@ -154,4 +171,4 @@ Contributions welcome. Read the [contribution guidelines](contributing.md) first
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+To the extent possible under law, the contributors have waived all copyright and related rights to this work. The figures in `media/` keep their own licences, given under each one.
